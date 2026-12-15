@@ -23,7 +23,6 @@ main {
 	margin-right: auto;
 	width:        fit-content;
 	max-width:    72ch;
-	text-align:   justify;
 }
 
 footer {
@@ -56,4 +55,5 @@ h1 {
 p {
 	width:         fit-content;
 	border-radius: 2px;
+	white-space:   pre-wrap;
 }
