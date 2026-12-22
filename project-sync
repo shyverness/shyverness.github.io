@@ -1,0 +1,16 @@
+#!/usr/bin/env bash
+
+projects=(
+	~/Desktop/outing/roque
+	~/Desktop/outing/physa
+	~/Desktop/outing/view
+)
+
+mkdir -p project
+project_dir="$(pwd)/project"
+
+for project in "${projects[@]}"; do
+	name=$(basename "$project")
+	git -C "$project" bundle create "$project_dir/$name.bundle" --all
+done
+
